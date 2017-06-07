@@ -16,9 +16,10 @@
 - refute wrong knowledge
 
 # P2: Characterizing current "human knowledge" by merely looking into KB
-- general structure: is everything "Tree-like"? Will taxonomy emergent from concept graph?
-- what are the most fundamental concepts/"root concepts"? ([a handy way](https://github.com/tree-pi/conceptgraph/blob/master/rootconcept/rootConcepts.txt): count number of instances)
-- A special topic: compared to "scientific taxonomy", what are the dimensions that people actually use in categorization? Proposal: "practical use" is essential! ([eg](https://github.com/tree-pi/conceptgraph/blob/master/concept_structure/sub_categ.txt), for "plant", "ingredient" and "flavor" are quite prominent subconcepts;)
+- What structure will emerge from concept graph? Is everything "Tree-like"?
+  - what are the most fundamental concepts/"root concepts"? ([a handy way](https://github.com/tree-pi/conceptgraph/blob/master/rootconcept/rootConcepts.txt): count number of instances)
+  - A special topic: compared to "scientific taxonomy", what are the dimensions that people actually use in categorization? 
+  Proposal: "practical use" is essential! ([eg](https://github.com/tree-pi/conceptgraph/blob/master/concept_structure/sub_categ.txt), for "plant", "ingredient" and "flavor" are quite prominent subconcepts;)
 - compare concept structure in different disciplines (eg: science VS art), like depth and width; 
 
 
